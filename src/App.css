@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#body{
+    background-image: url(./images/bg7x0dAlqZCqH2eV.jpeg);
+    background-repeat: no-repeat;
+    background-size: 100% 100vh;
+}
+#searchInput{
+    padding: 10px;
+}
+#searchInput:focus{
+    box-shadow: none;
+}
+#card{
+    backdrop-filter: blur(5px);
+}
+#ForecastCard{
+    backdrop-filter: blur(5px);
+}
